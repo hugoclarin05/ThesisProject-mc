@@ -8911,7 +8911,7 @@ PrefabInstance:
       objectReference: {fileID: 383888107}
     - target: {fileID: 9049809639857903987, guid: 58c980b6346c66441b2673c49b144dd5, type: 3}
       propertyPath: mouseSensitivity
-      value: 10
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 9049809639857903987, guid: 58c980b6346c66441b2673c49b144dd5, type: 3}
       propertyPath: alternateLocalPosition.x
