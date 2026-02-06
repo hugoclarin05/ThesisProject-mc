@@ -2703,6 +2703,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2805030322442587799}
+  - component: {fileID: -8385929005495994147}
   m_Layer: 0
   m_Name: S_PlayerCharacterPrefab
   m_TagString: Untagged
@@ -2727,6 +2728,19 @@ Transform:
   - {fileID: 7852196563660109650}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-8385929005495994147
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9050557809827418289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15bbc88a1126b8e45abea203902001f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  movementSpeed: 150
 --- !u!1 &9129235703566125348
 GameObject:
   m_ObjectHideFlags: 0
